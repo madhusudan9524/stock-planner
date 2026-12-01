@@ -6,10 +6,3 @@ SPYV,block,ETF
 TLT,block,ETF
 EWT,block,ETF
 GOOG,block,duplicate share class of GOOGL
-FIVE,caution,Earnings after close Wed Dec 2 (inside holding window) - binary event
-VEEV,caution,Earnings after close Thu Dec 3 (inside holding window) - binary event
-SLDE,caution,Heavy insider selling in last 6 months; small cap
-GOOGL,caution,Communication Services rallied ~4% Mon Nov 30 - part of the signal may already be used up
-MRVL,caution,Earnings after close Tue Dec 1
-HPE,caution,Earnings after close Thu Dec 3
-CRM,caution,Earnings Wed Dec 2

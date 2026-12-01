@@ -43,6 +43,8 @@ if __name__ == "__main__":
         meta = pd.concat([meta, add[~add.ticker.isin(meta.ticker)]])
         meta.to_csv(os.path.join(DATA, "meta.csv"), index=False)
     panel = fetch(meta.ticker.tolist())
+    if panel.ticker.nunique() < 0.7 * len(meta):  # Yahoo throttled/failed: keep yesterday's picks rather than score a thin universe
+        sys.exit(f"only {panel.ticker.nunique()} of {len(meta)} tickers downloaded - aborting")
     panel["date"] = pd.to_datetime(panel["date"]).dt.tz_localize(None)
     for c in ["open", "high", "low", "close", "volume"]:
         panel[c] = panel[c].astype("float32")

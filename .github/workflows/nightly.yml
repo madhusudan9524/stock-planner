@@ -1,0 +1,40 @@
+name: Nightly scoring (fresh closing prices)
+on:
+  schedule:
+    - cron: "30 21 * * 1-5"   # 21:30 UTC = 4:30pm EST / 5:30pm EDT, after the US close
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -q yfinance lightgbm pandas pyarrow scikit-learn scipy
+      - name: Fetch fresh prices (Yahoo Finance)
+        run: python fetch_prices.py
+      - name: Build features
+        run: python build_dataset.py
+      - name: Score and pick
+        run: |
+          python score_today.py | tee output/score_log.txt
+          python - <<'PY'
+          import pandas as pd, datetime as dt
+          p = pd.read_parquet("data/panel.parquet")
+          cnt = p.groupby("date").ticker.count()
+          last = cnt[cnt >= 0.5 * cnt.max()].index.max()
+          open("output/data_date.txt", "w").write(f"{last.date()}\nscored_utc={dt.datetime.utcnow():%Y-%m-%d %H:%M}\ntickers={cnt.max()}\n")
+          print(open("output/data_date.txt").read())
+          PY
+      - name: Commit picks
+        run: |
+          git config user.name "stock-planner-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add output/daily4.csv output/scores_all.csv output/picks.csv output/data_date.txt output/score_log.txt
+          git commit -m "Picks from close of $(head -1 output/data_date.txt)" || echo "nothing to commit"
+          git push
