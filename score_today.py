@@ -67,20 +67,20 @@ cand = S[(S.vol_rank <= 0.5) & (S.news_flag != "block")]
 picks = cand.head(10)
 picks.to_csv(os.path.join(OUT, "picks.csv"), index=False)
 cols = ["model_rank", "ticker", "name", "sector", "score_blend", "ann_vol", "r5", "r21", "dist_ma50", "hi52_prox", "news_flag"]
-# ---- daily ladder: 2 stable (calmer half) + 2 volatile (top 20% vol), all in different industries
-ok = S[S.news_flag == "ok"].copy()
+# ---- daily picks: top 4 by model score among the calmer half of stocks, all different industries, max 2 per sector.
+# (Walk-forward 2014-2026: calmer-half picks beat a 2-stable/2-volatile mix on return, Sharpe and drawdown;
+#  volatile-stock gains in the backtest are mostly survivorship bias, not model skill.)
+ok = S[(S.news_flag == "ok") & (S.vol_rank <= 0.5)].copy()
 ok["grp"] = ok.industry.fillna(ok.sector)
-chosen, used = [], set()
-for pool, n in [(ok[ok.vol_rank <= 0.5], 2), (ok[ok.vol_rank >= 0.8], 2)]:
-    k = 0
-    for _, r in pool.iterrows():
-        if k == n:
-            break
-        if r.grp in used or (r.sector in {c.sector for c in chosen} and len(chosen) < 3):
-            continue
-        chosen.append(r); used.add(r.grp); k += 1
+chosen, used, secs = [], set(), {}
+for _, r in ok.iterrows():
+    if len(chosen) == 4:
+        break
+    if r.grp in used or secs.get(r.sector, 0) >= 2:
+        continue
+    chosen.append(r); used.add(r.grp); secs[r.sector] = secs.get(r.sector, 0) + 1
 ladder = pd.DataFrame(chosen)
-ladder["bucket"] = ["stable", "stable", "volatile", "volatile"][:len(ladder)]
+ladder["bucket"] = "calmer"
 ladder.to_csv(os.path.join(OUT, "daily4.csv"), index=False)
 print("DAILY 4:\n", ladder[["bucket", "ticker", "name", "industry", "reason"]].to_string(index=False))
 print("as of", S.date.max().date())
