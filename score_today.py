@@ -21,6 +21,7 @@ last = Xp[Xp.date == Xp.date.max()].copy()
 m = lgb.Booster(model_file=os.path.join(OUT, "lgb_final.txt"))
 rj = json.load(open(os.path.join(OUT, "ridge_final.json")))
 last["score_lgb"] = m.predict(last[rj["feats"]])
+contrib = m.predict(last[rj["feats"]], pred_contrib=True)[:, :-1]  # per-factor push on each stock's score
 last["score_ridge"] = last[rj["feats"]].values @ np.array(rj["ridge_coef"]) + rj["ridge_intercept"]
 last["score_blend"] = last.score_lgb.rank(pct=True) * 0.7 + last.score_ridge.rank(pct=True) * 0.3
 meta = pd.read_csv(os.path.join(ROOT, "data/meta.csv"))[["ticker", "name", "industry", "market_cap"]]
@@ -36,6 +37,30 @@ if os.path.exists(flags_path):
     S["news_flag"] = S.ticker.map(fl.flag).fillna("ok")
     S["news_note"] = S.ticker.map(fl.note).fillna("")
 
+LABEL = {"r1": "1-day move", "r5": "last week's move", "r10": "2-week move", "r21": "1-month move", "r63": "3-month trend",
+         "r126": "6-month trend", "mom_12_1": "12-month momentum", "ytd": "year-to-date move", "z5": "size of last week's move vs its usual swings",
+         "dist_ma20": "distance from 20-day average", "dist_ma50": "distance from 50-day average", "dist_ma200": "distance from 200-day average",
+         "rsi14": "RSI (overbought/oversold)", "bb_pctb": "position in its Bollinger band", "vol21": "recent volatility", "vol63": "3-month volatility",
+         "vol_ratio": "volatility trend", "atr_pct": "daily trading range", "beta63": "market sensitivity (beta)", "idio_vol63": "company-specific volatility",
+         "max_ret21": "biggest up-day this month", "min_ret21": "biggest down-day this month", "skew63": "return skew", "downside_vol": "downside volatility",
+         "vol_surge5": "trading volume surge", "vol_surge1": "yesterday's volume", "log_dollar_vol": "trading liquidity", "dvol_trend": "volume trend",
+         "obv_slope21": "buying vs selling volume", "up_vol_ratio21": "volume on up-days", "gap_last": "recent news gap", "gap_vol_event": "recent news shock",
+         "days_since_event": "time since last news shock", "event_drift": "move since last news shock", "big_move_count63": "number of big moves lately",
+         "gap1": "overnight gap", "hi52_prox": "distance below 52-week high", "lo52_prox": "distance above 52-week low", "new_high20": "fresh 20-day high",
+         "sec_r5": "sector's last week", "sec_r21": "sector's last month", "sec_breadth": "sector breadth", "rel_sec_r5": "last week vs its sector",
+         "rel_sec_r21": "last month vs its sector", "mkt_r5": "market's last week", "mkt_r21": "market's last month", "mkt_vol21": "market volatility",
+         "mkt_breadth200": "market breadth", "mkt_dd": "market drawdown", "month": "time of year", "dow": "day of week", "is_dec_late": "late-December effect"}
+RAW = {"r5": "r5", "r21": "r21", "r63": "r63", "dist_ma50": "dist_ma50", "hi52_prox": "hi52_prox", "rsi14": "rsi14"}
+def why(i):
+    c = pd.Series(contrib[i], index=rj["feats"])
+    c = c[[f for f in c.index if f in LABEL]].sort_values(ascending=False).head(3)
+    return "; ".join(f"{LABEL[f]} (+)" for f in c.index)
+last_pos = {t: i for i, t in enumerate(last.ticker)}
+def plain(r):
+    bits = [f"{r.r21*100:+.0f}% past month", f"{r.r5*100:+.0f}% past week", f"{-r.hi52_prox*100:.0f}% below 52-wk high",
+            f"swings ~{r.ann_vol*100:.0f}%/yr"]
+    return ", ".join(bits) + ". Top model drivers: " + why(last_pos[r.ticker])
+S["reason"] = S.apply(plain, axis=1)
 S = S.sort_values("score_blend", ascending=False)
 S.to_csv(os.path.join(OUT, "scores_all.csv"), index=False)
 cand = S[(S.vol_rank <= 0.5) & (S.news_flag != "block")]
@@ -57,7 +82,7 @@ for pool, n in [(ok[ok.vol_rank <= 0.5], 2), (ok[ok.vol_rank >= 0.8], 2)]:
 ladder = pd.DataFrame(chosen)
 ladder["bucket"] = ["stable", "stable", "volatile", "volatile"][:len(ladder)]
 ladder.to_csv(os.path.join(OUT, "daily4.csv"), index=False)
-print("DAILY 4:\n", ladder[["bucket", "ticker", "name", "sector", "industry", "ann_vol", "r21", "score_blend"]].round(3).to_string(index=False))
+print("DAILY 4:\n", ladder[["bucket", "ticker", "name", "industry", "reason"]].to_string(index=False))
 print("as of", S.date.max().date())
 print(picks[cols].round(3).to_string(index=False))
 print("\nnext 15 candidates:\n", cand.iloc[10:25][cols].round(3).to_string(index=False))
