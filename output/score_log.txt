@@ -1,49 +1,49 @@
 DAILY 4:
-   bucket ticker                                       name                                   industry                                                                                                                                                                                  reason
-  stable    RRR Red Rock Resorts Inc. Class A Common Stock                             Hotels/Resorts -9% past month, -6% past week, 33% below 52-wk high, swings ~34%/yr. Top model drivers: market's last week (+); size of last week's move vs its usual swings (+); trading liquidity (+)
-  stable    ZTS           Zoetis Inc. Class A Common Stock Biotechnology: Pharmaceutical Preparations                                   -1% past month, -1% past week, 39% below 52-wk high, swings ~36%/yr. Top model drivers: sector breadth (+); market's last week (+); overnight gap (+)
-volatile   TTAN     ServiceTitan Inc. Class A Common Stock    Computer Software: Prepackaged Software                     -10% past month, -3% past week, 31% below 52-wk high, swings ~83%/yr. Top model drivers: market's last week (+); trading liquidity (+); last week vs its sector (+)
-volatile   CDNA                   CareDx Inc. Common Stock                       Medical Specialities               -8% past month, +6% past week, 9% below 52-wk high, swings ~72%/yr. Top model drivers: sector breadth (+); distance above 52-week low (+); number of big moves lately (+)
-as of 2026-12-01
- model_rank ticker                                              name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
-         10    RRR        Red Rock Resorts Inc. Class A Common Stock Consumer Discretionary        0.937    0.340 -0.064 -0.090     -0.091     -0.332        ok
-         25    ZTS                  Zoetis Inc. Class A Common Stock            Health Care        0.876    0.365 -0.010 -0.007      0.015     -0.385        ok
-         28    OTF    Blue Owl Technology Finance Corp. Common Stock                Unknown        0.868    0.254  0.010 -0.032     -0.023     -0.300        ok
-         34   ICUI                     ICU Medical Inc. Common Stock            Health Care        0.858    0.322 -0.034  0.035      0.010     -0.095        ok
-         35    WAL Western Alliance Bancorporation Common Stock (DE)             Financials        0.857    0.263  0.001 -0.081     -0.062     -0.259        ok
-         37    MTN                    Vail Resorts Inc. Common Stock Consumer Discretionary        0.850    0.326 -0.078 -0.109     -0.084     -0.160        ok
-         39      J                Jacobs Solutions Inc. Common Stock            Industrials        0.847    0.326 -0.061 -0.043      0.006     -0.077        ok
-         44   GOLF              Acushnet Holdings Corp. Common Stock Consumer Discretionary        0.839    0.300 -0.006 -0.033     -0.002     -0.302        ok
-         46   SLDE        Slide Insurance Holdings Inc. Common Stock             Financials        0.837    0.346 -0.050 -0.068     -0.001     -0.111        ok
-         48   PFSI     PennyMac Financial Services Inc. Common Stock             Financials        0.832    0.351  0.011 -0.044     -0.033     -0.619        ok
+ bucket ticker                                           name                           industry                                                                                                                                                                                   reason
+calmer    RRR     Red Rock Resorts Inc. Class A Common Stock                     Hotels/Resorts -13% past month, -7% past week, 33% below 52-wk high, swings ~34%/yr. Top model drivers: trading liquidity (+); market's last week (+); size of last week's move vs its usual swings (+)
+calmer   FIVE                   Five Below Inc. Common Stock Department/Specialty Retail Stores  -14% past month, -9% past week, 22% below 52-wk high, swings ~40%/yr. Top model drivers: size of last week's move vs its usual swings (+); last week vs its sector (+); 2-week move (+)
+calmer    HIW         Highwoods Properties Inc. Common Stock      Real Estate Investment Trusts                             -4% past month, -3% past week, 11% below 52-wk high, swings ~28%/yr. Top model drivers: sector's last month (+); trading liquidity (+); last week's move (+)
+calmer    ACI Albertsons Companies Inc. Class A Common Stock                        Food Chains                          -11% past month, -5% past week, 32% below 52-wk high, swings ~40%/yr. Top model drivers: sector's last month (+); market volatility (+); sector's last week (+)
+as of 2026-12-02
+ model_rank ticker                                           name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
+          7    RRR     Red Rock Resorts Inc. Class A Common Stock Consumer Discretionary        0.929    0.338 -0.070 -0.132     -0.089     -0.331        ok
+         12   FIVE                   Five Below Inc. Common Stock Consumer Discretionary        0.909    0.395 -0.091 -0.143     -0.099     -0.220        ok
+         13    HIW         Highwoods Properties Inc. Common Stock            Real Estate        0.908    0.281 -0.028 -0.037     -0.002     -0.110        ok
+         16    ACI Albertsons Companies Inc. Class A Common Stock       Consumer Staples        0.886    0.403 -0.045 -0.111     -0.033     -0.321        ok
+         22    MAC            Macerich Company (The) Common Stock            Real Estate        0.876    0.270 -0.014 -0.042      0.002     -0.097        ok
+         24    SHC             Sotera Health Company Common Stock            Health Care        0.872    0.323  0.039 -0.044     -0.023     -0.133        ok
+         26      J             Jacobs Solutions Inc. Common Stock            Industrials        0.869    0.332 -0.003 -0.054      0.029     -0.054        ok
+         29    WLK              Westlake Corporation Common Stock            Industrials        0.862    0.345  0.023 -0.122     -0.019     -0.487        ok
+         32   PODD               Insulet Corporation Common Stock            Health Care        0.848    0.387 -0.022 -0.105     -0.032     -0.565        ok
+         35    ZTS               Zoetis Inc. Class A Common Stock            Health Care        0.842    0.364 -0.033 -0.053      0.009     -0.388        ok
 
 next 15 candidates:
-  model_rank ticker                                                                                    name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
-         55    MMS                                                               Maximus Inc. Common Stock Consumer Discretionary        0.819    0.358 -0.037 -0.067     -0.020     -0.389        ok
-         56   VRTX                                        Vertex Pharmaceuticals Incorporated Common Stock            Health Care        0.817    0.312 -0.030 -0.066     -0.007     -0.074        ok
-         58   STWD                               STARWOOD PROPERTY TRUST INC. Starwood Property Trust Inc.            Real Estate        0.814    0.305  0.001 -0.098     -0.111     -0.362        ok
-         63    DBX                                                       Dropbox Inc. Class A Common Stock             Technology        0.807    0.370  0.028  0.003      0.041     -0.039        ok
-         65    WES       Western Midstream Partners LP Common Units Representing Limited Partner Interests              Utilities        0.804    0.235  0.065 -0.053     -0.001     -0.118        ok
-         66    SHC                                                      Sotera Health Company Common Stock            Health Care        0.800    0.303 -0.001 -0.110     -0.072     -0.175        ok
-         70   SOJE Southern Company (The) Series 2020C 4.20% Junior Subordinated Notes due October 15 2060              Utilities        0.786    0.177  0.015  0.024      0.016     -0.116        ok
-         72   OSIS                                                      OSI Systems Inc. Common Stock (DE)             Technology        0.781    0.312  0.047  0.013      0.027     -0.348        ok
-         75    MSA                                                    MSA Safety Incorporated Common Stock            Health Care        0.776    0.264  0.043  0.012      0.011     -0.103        ok
-         78    PJT                                                  PJT Partners Inc. Class A Common Stock             Financials        0.773    0.360  0.002 -0.038     -0.005     -0.244        ok
-         79    MHO                                                             M/I Homes Inc. Common Stock Consumer Discretionary        0.772    0.391  0.006 -0.010     -0.016     -0.221        ok
-         80   PODD                                                        Insulet Corporation Common Stock            Health Care        0.770    0.386  0.028 -0.081     -0.032     -0.564        ok
-         82   MSGE                          Madison Square Garden Entertainment Corp. Class A Common Stock Consumer Discretionary        0.767    0.310 -0.025  0.009      0.015     -0.083        ok
-         83    BOX                                                           Box Inc. Class A Common Stock             Technology        0.767    0.312 -0.020  0.028      0.109     -0.045        ok
-         84   NMIH                                                          NMI Holdings Inc. Common Stock             Financials        0.765    0.349 -0.027 -0.117     -0.066     -0.176        ok
+  model_rank ticker                                                      name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
+         42   STWD STARWOOD PROPERTY TRUST INC. Starwood Property Trust Inc.            Real Estate        0.829    0.301 -0.024 -0.119     -0.099     -0.357        ok
+         44   PIPR                      Piper Sandler Companies Common Stock             Financials        0.823    0.393  0.012 -0.066     -0.039     -0.318        ok
+         46   LINE                                 Lineage Inc. Common Stock            Real Estate        0.821    0.379 -0.003 -0.120     -0.062     -0.258        ok
+         47    KRC                    Kilroy Realty Corporation Common Stock            Real Estate        0.820    0.312 -0.018 -0.056     -0.018     -0.134        ok
+         49    LVS                        Las Vegas Sands Corp. Common Stock Consumer Discretionary        0.818    0.304 -0.062 -0.028     -0.024     -0.444        ok
+         51   MEDP                        Medpace Holdings Inc. Common Stock            Health Care        0.817    0.325 -0.010 -0.035     -0.014     -0.097        ok
+         55    MRP             Millrose Properties Inc. Class A Common Stock             Financials        0.812    0.405 -0.005 -0.051      0.030     -0.179        ok
+         56   EXEL                                Exelixis Inc. Common Stock            Health Care        0.808    0.285  0.013 -0.026      0.058     -0.061        ok
+         57   STLD                                       Steel Dynamics Inc.            Industrials        0.807    0.368  0.027 -0.123     -0.053     -0.215        ok
+         59    MTN                            Vail Resorts Inc. Common Stock Consumer Discretionary        0.800    0.321 -0.086 -0.123     -0.081     -0.157        ok
+         61   OSIS                        OSI Systems Inc. Common Stock (DE)             Technology        0.793    0.311  0.071  0.016      0.028     -0.348        ok
+         63   GILD                         Gilead Sciences Inc. Common Stock            Health Care        0.790    0.275 -0.017  0.029      0.089     -0.017        ok
+         66   CRUS                            Cirrus Logic Inc. Common Stock             Technology        0.786    0.375 -0.005  0.033      0.001     -0.356        ok
+         68    KFY                                   Korn Ferry Common Stock Consumer Discretionary        0.783    0.270 -0.041 -0.082     -0.033     -0.165        ok
+         69     RS                                Reliance Inc. Common Stock            Industrials        0.782    0.252  0.016 -0.063      0.013     -0.063        ok
 
 high-vol names the model likes (excluded by the volatility rule):
-  model_rank ticker                                     name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
-          1   TTAN   ServiceTitan Inc. Class A Common Stock             Technology        0.977    0.833 -0.029 -0.101     -0.003     -0.313        ok
-          2   NTNX        Nutanix Inc. Class A Common Stock             Technology        0.968    0.477 -0.187 -0.303     -0.279     -0.373        ok
-          3    FIG          Figma Inc. Class A Common Stock             Technology        0.966    0.637  0.015 -0.198     -0.156     -0.560        ok
-          4   QLYS                 Qualys Inc. Common Stock             Technology        0.954    0.747  0.062 -0.063      0.072     -0.088        ok
-          5   APPN  Appian Corporation Class A Common Stock             Technology        0.950    0.656  0.003  0.117      0.177     -0.023        ok
-          6   HURN Huron Consulting Group Inc. Common Stock Consumer Discretionary        0.950    0.440  0.026 -0.093      0.018     -0.111        ok
-          7   HNGE   Hinge Health Inc. Class A Common Stock             Technology        0.947    0.433 -0.014 -0.046      0.011     -0.115        ok
-          8    LIF                Life360 Inc. Common Stock             Technology        0.947    0.482 -0.029 -0.095     -0.059     -0.484        ok
-          9   ACAD ACADIA Pharmaceuticals Inc. Common Stock            Health Care        0.946    0.648  0.003 -0.139     -0.101     -0.420        ok
-         11   INTU                 Intuit Inc. Common Stock             Technology        0.936    0.483 -0.022 -0.210     -0.134     -0.596        ok
+  model_rank ticker                                          name           sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
+          1    LIF                     Life360 Inc. Common Stock       Technology        0.989    0.487  0.010 -0.087     -0.045     -0.477        ok
+          2    FIG               Figma Inc. Class A Common Stock       Technology        0.956    0.631  0.037 -0.209     -0.143     -0.555        ok
+          3   NVST     Envista Holdings Corporation Common Stock      Health Care        0.946    0.414 -0.034 -0.044     -0.013     -0.220        ok
+          4   ORCL               Oracle Corporation Common Stock       Technology        0.937    0.688 -0.025 -0.104     -0.157     -0.567        ok
+          5   DNTH       Dianthus Therapeutics Inc. Common Stock      Health Care        0.936    0.486 -0.092  0.117      0.070     -0.208        ok
+          6   INGM Ingram Micro Holding Corporation Common Stock       Technology        0.934    0.438  0.011  0.002     -0.011     -0.143        ok
+          8   FRSH          Freshworks Inc. Class A Common Stock       Technology        0.929    0.443 -0.013 -0.114     -0.060     -0.187        ok
+          9   DOCS            Doximity Inc. Class A Common Stock       Technology        0.917    0.443 -0.001 -0.097     -0.034     -0.424        ok
+         10   FRPT                    Freshpet Inc. Common Stock Consumer Staples        0.911    0.446  0.070 -0.045      0.035     -0.222        ok
+         11   ATRC                    AtriCure Inc. Common Stock      Health Care        0.910    0.427 -0.038 -0.089     -0.048     -0.167        ok
