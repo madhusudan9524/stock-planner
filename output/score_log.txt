@@ -1,49 +1,49 @@
 DAILY 4:
- bucket ticker                                           name                            industry                                                                                                                                                                                reason
-calmer    MRP  Millrose Properties Inc. Class A Common Stock                         Real Estate                           -11% past month, -8% past week, 28% below 52-wk high, swings ~41%/yr. Top model drivers: trading liquidity (+); sector breadth (+); sector's last month (+)
-calmer   BANF             BancFirst Corporation Common Stock                         Major Banks -15% past month, -11% past week, 18% below 52-wk high, swings ~21%/yr. Top model drivers: size of last week's move vs its usual swings (+); trading liquidity (+); sector breadth (+)
-calmer   PRMB  Primo Brands Corporation Class A Common Stock Beverages (Production/Distribution)                           -9% past month, -3% past week, 13% below 52-wk high, swings ~36%/yr. Top model drivers: sector's last month (+); market volatility (+); market drawdown (+)
-calmer    OTF Blue Owl Technology Finance Corp. Common Stock                                 NaN                        -8% past month, +1% past week, 35% below 52-wk high, swings ~25%/yr. Top model drivers: sector's last month (+); market volatility (+); market's last week (+)
-as of 2026-12-17
- model_rank ticker                                          name           sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
-          1    MRP Millrose Properties Inc. Class A Common Stock       Financials        0.992    0.410 -0.076 -0.115     -0.099     -0.284        ok
-          3   BANF            BancFirst Corporation Common Stock       Financials        0.986    0.211 -0.107 -0.151     -0.115     -0.182        ok
-          5    NIC          Nicolet Bankshares Inc. Common Stock       Financials        0.979    0.206 -0.060 -0.156     -0.137     -0.201        ok
-          7   ABCB                   Ameris Bancorp Common Stock       Financials        0.958    0.190 -0.052 -0.151     -0.129     -0.256        ok
-          9    NNI                      Nelnet Inc. Common Stock       Financials        0.955    0.216 -0.056 -0.121     -0.108     -0.237        ok
-         10   RNST             Renasant Corporation Common Stock       Financials        0.944    0.229 -0.053 -0.144     -0.137     -0.238        ok
-         14    UCB      United Community Banks Inc. Common Stock       Financials        0.939    0.238 -0.053 -0.181     -0.144     -0.203        ok
-         15    JXN  Jackson Financial Inc. Class A Common Stock        Financials        0.936    0.299 -0.054 -0.190     -0.166     -0.233        ok
-         17    EBC          Eastern Bankshares Inc. Common Stock       Financials        0.934    0.218 -0.059 -0.161     -0.135     -0.206        ok
-         18   PRMB Primo Brands Corporation Class A Common Stock Consumer Staples        0.929    0.361 -0.029 -0.092      0.007     -0.129        ok
+ bucket ticker                                 name                                industry                                                                                                                                                                          reason
+calmer    NIC Nicolet Bankshares Inc. Common Stock                             Major Banks                     -16% past month, -5% past week, 20% below 52-wk high, swings ~21%/yr. Top model drivers: sector's last month (+); sector breadth (+); trading liquidity (+)
+calmer    EBC Eastern Bankshares Inc. Common Stock                    Savings Institutions                     -16% past month, -5% past week, 21% below 52-wk high, swings ~22%/yr. Top model drivers: sector's last month (+); sector breadth (+); market volatility (+)
+calmer    MHO          M/I Homes Inc. Common Stock                            Homebuilding -7% past month, -8% past week, 30% below 52-wk high, swings ~41%/yr. Top model drivers: trading liquidity (+); size of last week's move vs its usual swings (+); 1-day move (+)
+calmer   QTWO        Q2 Holdings Inc. Common Stock Computer Software: Prepackaged Software                  -15% past month, +2% past week, 21% below 52-wk high, swings ~37%/yr. Top model drivers: market's last month (+); trading liquidity (+); volume on up-days (+)
+as of 2026-12-18
+ model_rank ticker                                          name     sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
+          1    NIC          Nicolet Bankshares Inc. Common Stock Financials        0.989    0.205 -0.047 -0.162     -0.137     -0.203        ok
+          3   RNST             Renasant Corporation Common Stock Financials        0.983    0.229 -0.035 -0.162     -0.142     -0.245        ok
+          5    EBC          Eastern Bankshares Inc. Common Stock Financials        0.971    0.218 -0.048 -0.165     -0.139     -0.212        ok
+          6   BANF            BancFirst Corporation Common Stock Financials        0.969    0.210 -0.091 -0.153     -0.114     -0.183        ok
+          7   ABCB                   Ameris Bancorp Common Stock Financials        0.961    0.190 -0.034 -0.153     -0.127     -0.256        ok
+          8    MRP Millrose Properties Inc. Class A Common Stock Financials        0.959    0.411 -0.079 -0.112     -0.095     -0.282        ok
+          9    CNS               Cohen & Steers Inc Common Stock Financials        0.955    0.334 -0.044 -0.072     -0.095     -0.267        ok
+         10    JXN  Jackson Financial Inc. Class A Common Stock  Financials        0.952    0.300 -0.016 -0.178     -0.155     -0.225        ok
+         11   PIPR          Piper Sandler Companies Common Stock Financials        0.952    0.390 -0.023 -0.138     -0.127     -0.402        ok
+         12   TFSL        TFS Financial Corporation Common Stock Financials        0.950    0.184 -0.036 -0.104     -0.099     -0.216        ok
 
 next 15 candidates:
-  model_rank ticker                                                           name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
-         20    PRI                                    Primerica Inc. Common Stock             Financials        0.924    0.237 -0.033 -0.131     -0.090     -0.207        ok
-         22    PFG                     Principal Financial Group Inc Common Stock             Financials        0.923    0.357 -0.035 -0.143     -0.121     -0.195        ok
-         23    OTF                 Blue Owl Technology Finance Corp. Common Stock                Unknown        0.922    0.247  0.013 -0.079     -0.068     -0.351        ok
-         24   QTWO                                  Q2 Holdings Inc. Common Stock             Technology        0.921    0.365 -0.020 -0.176     -0.129     -0.235        ok
-         25   TTEK                                   Tetra Tech Inc. Common Stock Consumer Discretionary        0.917    0.342 -0.067 -0.103     -0.072     -0.186        ok
-         27   VOYA                               Voya Financial Inc. Common Stock             Financials        0.916    0.310 -0.022 -0.129     -0.097     -0.163        ok
-         28     MC                          Moelis & Company Class A Common Stock             Financials        0.912    0.331 -0.033 -0.164     -0.152     -0.390        ok
-         29    MET                                      MetLife Inc. Common Stock             Financials        0.912    0.292 -0.029 -0.125     -0.099     -0.137        ok
-         31   UHAL                            U-Haul Holding Company Common Stock Consumer Discretionary        0.911    0.274 -0.048 -0.048     -0.072     -0.316        ok
-         32     AX                               Axos Financial Inc. Common Stock             Financials        0.911    0.249 -0.018 -0.106     -0.101     -0.250        ok
-         33    CRC                  California Resources Corporation Common Stock                 Energy        0.910    0.341 -0.100 -0.139     -0.183     -0.430        ok
-         34   PEGA                                  Pegasystems Inc. Common Stock             Technology        0.906    0.415 -0.071 -0.112     -0.146     -0.563        ok
-         35     AR                      Antero Resources Corporation Common Stock                 Energy        0.898    0.381 -0.103 -0.121     -0.134     -0.283        ok
-         37     BJ                 BJ's Wholesale Club Holdings Inc. Common Stock Consumer Discretionary        0.894    0.294 -0.088 -0.155     -0.098     -0.159        ok
-         38   MSGE Madison Square Garden Entertainment Corp. Class A Common Stock Consumer Discretionary        0.887    0.323 -0.083 -0.006     -0.017     -0.102        ok
+  model_rank ticker                                               name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
+         14    MHO                        M/I Homes Inc. Common Stock Consumer Discretionary        0.939    0.411 -0.084 -0.071     -0.092     -0.298        ok
+         15     MC              Moelis & Company Class A Common Stock             Financials        0.931    0.329 -0.022 -0.165     -0.148     -0.389        ok
+         17    NNI                           Nelnet Inc. Common Stock             Financials        0.924    0.218 -0.033 -0.117     -0.096     -0.229        ok
+         19   MCHB             Mechanics Bancorp Class A Common Stock             Financials        0.911    0.201 -0.035 -0.082     -0.094     -0.237        ok
+         21    UCB           United Community Banks Inc. Common Stock             Financials        0.908    0.238 -0.032 -0.174     -0.137     -0.198        ok
+         23    PRI                        Primerica Inc. Common Stock             Financials        0.904    0.237 -0.008 -0.114     -0.077     -0.196        ok
+         25    BKU                       BankUnited Inc. Common Stock             Financials        0.901    0.232 -0.038 -0.121     -0.108     -0.253        ok
+         26    ACT                   Enact Holdings Inc. Common Stock             Financials        0.900    0.250 -0.014 -0.083     -0.088     -0.176        ok
+         30   QTWO                      Q2 Holdings Inc. Common Stock             Technology        0.894    0.368  0.021 -0.148     -0.106     -0.214        ok
+         32   PEGA                      Pegasystems Inc. Common Stock             Technology        0.893    0.415 -0.011 -0.064     -0.148     -0.566        ok
+         33    GNW                Genworth Financial Inc Common Stock             Financials        0.893    0.278 -0.004 -0.118     -0.156     -0.345        ok
+         34   HOMB                  Home BancShares Inc. Common Stock             Financials        0.890    0.177 -0.032 -0.128     -0.109     -0.183        ok
+         35    LVS                 Las Vegas Sands Corp. Common Stock Consumer Discretionary        0.886    0.350 -0.068 -0.102     -0.068     -0.459        ok
+         36   FIBK First Interstate BancSystem Inc. Common Stock (DE)             Financials        0.883    0.237 -0.026 -0.153     -0.123     -0.207        ok
+         40    CRC      California Resources Corporation Common Stock                 Energy        0.877    0.339 -0.020 -0.116     -0.177     -0.430        ok
 
 high-vol names the model likes (excluded by the volatility rule):
-  model_rank ticker                                           name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
-          2     WT                   WisdomTree Inc. Common Stock             Financials        0.988    0.434 -0.065 -0.105     -0.096     -0.257        ok
-          4    ACI Albertsons Companies Inc. Class A Common Stock       Consumer Staples        0.983    0.456 -0.155 -0.215     -0.196     -0.434        ok
-          6    CVI                   CVR Energy Inc. Common Stock                 Energy        0.967    0.631 -0.139 -0.348     -0.422     -0.607        ok
-          8   BLDR         Builders FirstSource Inc. Common Stock Consumer Discretionary        0.956    0.602 -0.101 -0.176     -0.170     -0.630        ok
-         11   MTDR         Matador Resources Company Common Stock                 Energy        0.942    0.446 -0.096 -0.155     -0.172     -0.333        ok
-         12   SHOO                Steven Madden Ltd. Common Stock Consumer Discretionary        0.941    0.563 -0.050 -0.207     -0.209     -0.347        ok
-         13   FRSH           Freshworks Inc. Class A Common Stock             Technology        0.940    0.439 -0.095 -0.159     -0.172     -0.297        ok
-         16    IBP  Installed Building Products Inc. Common Stock Consumer Discretionary        0.936    0.516 -0.076 -0.079     -0.031     -0.383        ok
-         19    WMS    Advanced Drainage Systems Inc. Common Stock Consumer Discretionary        0.924    0.474 -0.010 -0.045     -0.081     -0.346        ok
-         21   PLNT               Planet Fitness Inc. Common Stock Consumer Discretionary        0.923    0.457 -0.055 -0.161     -0.072     -0.541        ok
+  model_rank ticker                                               name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
+          2     WT                       WisdomTree Inc. Common Stock             Financials        0.986    0.429 -0.028 -0.075     -0.096     -0.259        ok
+          4   VCTR Victory Capital Holdings Inc. Class A Common Stock             Financials        0.982    0.422 -0.072 -0.065     -0.038     -0.128        ok
+         13   STEP          StepStone Group Inc. Class A Common Stock             Financials        0.939    0.511 -0.049 -0.063     -0.082     -0.447        ok
+         16   BLDR             Builders FirstSource Inc. Common Stock Consumer Discretionary        0.929    0.602 -0.126 -0.197     -0.176     -0.633        ok
+         18    FIG                    Figma Inc. Class A Common Stock             Technology        0.917    0.634 -0.055 -0.151     -0.234     -0.627        ok
+         20   FRSH               Freshworks Inc. Class A Common Stock             Technology        0.911    0.438 -0.070 -0.151     -0.171     -0.299        ok
+         22   HLNE    Hamilton Lane Incorporated Class A Common Stock             Financials        0.908    0.433 -0.026 -0.134     -0.112     -0.500        ok
+         24   CACC         Credit Acceptance Corporation Common Stock             Financials        0.903    0.517 -0.002 -0.074     -0.094     -0.309        ok
+         27   YETI                    YETI Holdings Inc. Common Stock Consumer Discretionary        0.899    0.472 -0.046 -0.164     -0.172     -0.376        ok
+         28    IBP      Installed Building Products Inc. Common Stock Consumer Discretionary        0.896    0.514 -0.075 -0.098     -0.025     -0.378        ok
