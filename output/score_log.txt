@@ -1,49 +1,49 @@
 DAILY 4:
- bucket ticker                                          name                            industry                                                                                                                                                            reason
-calmer   PRMB Primo Brands Corporation Class A Common Stock Beverages (Production/Distribution)       -8% past month, -1% past week, 14% below 52-wk high, swings ~35%/yr. Top model drivers: sector's last month (+); sector breadth (+); sector's last week (+)
-calmer   RNST             Renasant Corporation Common Stock                         Major Banks      -15% past month, -0% past week, 24% below 52-wk high, swings ~23%/yr. Top model drivers: sector's last month (+); sector's last week (+); sector breadth (+)
-calmer   TFSL        TFS Financial Corporation Common Stock                Savings Institutions    -9% past month, -2% past week, 22% below 52-wk high, swings ~18%/yr. Top model drivers: sector's last month (+); sector's last week (+); market volatility (+)
-calmer   POST               Post Holdings Inc. Common Stock                      Packaged Foods -12% past month, -3% past week, 37% below 52-wk high, swings ~26%/yr. Top model drivers: sector's last month (+); sector breadth (+); last week vs its sector (+)
+ bucket ticker                                           name                            industry                                                                                                                                                      reason
+calmer   PRMB  Primo Brands Corporation Class A Common Stock Beverages (Production/Distribution)  -8% past month, -1% past week, 14% below 52-wk high, swings ~35%/yr. Top model drivers: sector's last month (+); sector breadth (+); volume on up-days (+)
+calmer   BANF             BancFirst Corporation Common Stock                         Major Banks -20% past month, -2% past week, 20% below 52-wk high, swings ~21%/yr. Top model drivers: sector's last month (+); trading liquidity (+); sector breadth (+)
+calmer   TFSL         TFS Financial Corporation Common Stock                Savings Institutions  -8% past month, -1% past week, 21% below 52-wk high, swings ~18%/yr. Top model drivers: sector's last month (+); trading liquidity (+); sector breadth (+)
+calmer    OTF Blue Owl Technology Finance Corp. Common Stock                                 NaN    -6% past month, +2% past week, 34% below 52-wk high, swings ~25%/yr. Top model drivers: sector's last month (+); time of year (+); market volatility (+)
 as of 2026-12-24
- model_rank ticker                                          name           sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
-          4   PRMB Primo Brands Corporation Class A Common Stock Consumer Staples        0.933    0.350 -0.012 -0.080     -0.018     -0.139        ok
-          6   RNST             Renasant Corporation Common Stock       Financials        0.927    0.226 -0.005 -0.152     -0.129     -0.242        ok
-          7    NIC          Nicolet Bankshares Inc. Common Stock       Financials        0.923    0.202  0.007 -0.149     -0.121     -0.196        ok
-          8   BANF            BancFirst Corporation Common Stock       Financials        0.916    0.208 -0.028 -0.205     -0.133     -0.205        ok
-          9   TFSL        TFS Financial Corporation Common Stock       Financials        0.909    0.181 -0.022 -0.086     -0.094     -0.220        ok
-         10    PRI                   Primerica Inc. Common Stock       Financials        0.906    0.227  0.008 -0.115     -0.077     -0.200        ok
-         11     CG           The Carlyle Group Inc. Common Stock       Financials        0.904    0.406 -0.012 -0.045     -0.055     -0.431        ok
-         12   MORN                 Morningstar Inc. Common Stock       Financials        0.893    0.334  0.006 -0.059     -0.035     -0.103        ok
-         14    CNS               Cohen & Steers Inc Common Stock       Financials        0.889    0.333 -0.004 -0.081     -0.085     -0.264        ok
-         15   VOYA              Voya Financial Inc. Common Stock       Financials        0.887    0.305  0.016 -0.105     -0.076     -0.149        ok
+ model_rank ticker                                                 name           sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
+          2   PRMB        Primo Brands Corporation Class A Common Stock Consumer Staples        0.969    0.350 -0.010 -0.077     -0.016     -0.137        ok
+          3   BANF                   BancFirst Corporation Common Stock       Financials        0.961    0.209 -0.018 -0.197     -0.124     -0.197        ok
+          6   ABCB                          Ameris Bancorp Common Stock       Financials        0.937    0.189  0.006 -0.143     -0.113     -0.251        ok
+          7   TFSL               TFS Financial Corporation Common Stock       Financials        0.935    0.183 -0.011 -0.076     -0.085     -0.211        ok
+          8   RNST                    Renasant Corporation Common Stock       Financials        0.935    0.227  0.003 -0.145     -0.122     -0.236        ok
+         11    NIC                 Nicolet Bankshares Inc. Common Stock       Financials        0.931    0.203  0.017 -0.140     -0.111     -0.187        ok
+         12    OTF       Blue Owl Technology Finance Corp. Common Stock          Unknown        0.921    0.247  0.015 -0.062     -0.047     -0.341        ok
+         13     LW              Lamb Weston Holdings Inc. Common Stock  Consumer Staples        0.919    0.370 -0.012 -0.040     -0.053     -0.123        ok
+         14   MCHB               Mechanics Bancorp Class A Common Stock       Financials        0.919    0.200 -0.005 -0.103     -0.081     -0.232        ok
+         15   UNMA Unum Group 6.250% Junior Subordinated Notes due 2058       Financials        0.918    0.202 -0.025 -0.081     -0.069     -0.198        ok
 
 next 15 candidates:
-  model_rank ticker                                                  name           sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
-         16   POST                       Post Holdings Inc. Common Stock Consumer Staples        0.887    0.257 -0.028 -0.121     -0.093     -0.368        ok
-         18   CHYM             Chime Financial Inc. Class A Common Stock       Financials        0.884    0.394 -0.008  0.033      0.053     -0.077        ok
-         19   ABCB                           Ameris Bancorp Common Stock       Financials        0.872    0.188 -0.003 -0.151     -0.120     -0.258        ok
-         19   PIPR                  Piper Sandler Companies Common Stock       Financials        0.872    0.388 -0.013 -0.121     -0.124     -0.408        ok
-         21    FNF         Fidelity National Financial Inc. Common Stock       Financials        0.869    0.300  0.022 -0.025      0.015     -0.225        ok
-         22   MCHB                Mechanics Bancorp Class A Common Stock       Financials        0.867    0.199 -0.014 -0.111     -0.090     -0.239        ok
-         23    EQH                  Equitable Holdings Inc. Common Stock       Financials        0.864    0.337  0.013 -0.060     -0.056     -0.111        ok
-         24   CRBG                Corebridge Financial Inc. Common Stock       Financials        0.857    0.337  0.015 -0.062     -0.059     -0.117        ok
-         26   BWIN The Baldwin Insurance Group Inc. Class A Common Stock       Financials        0.856    0.031  0.003  0.004      0.006     -0.005        ok
-         28   TROW                 T. Rowe Price Group Inc. Common Stock       Financials        0.846    0.284  0.002 -0.075     -0.075     -0.207        ok
-         29   CURB                Curbline Properties Corp. Common Stock       Financials        0.844    0.247 -0.009  0.012      0.023     -0.064        ok
-         32     MC                 Moelis & Company Class A Common Stock       Financials        0.837    0.322 -0.018 -0.144     -0.150     -0.401        ok
-         35     LW               Lamb Weston Holdings Inc. Common Stock  Consumer Staples        0.835    0.370 -0.017 -0.044     -0.058     -0.128        ok
-         36    EBC                  Eastern Bankshares Inc. Common Stock       Financials        0.833    0.219 -0.005 -0.154     -0.129     -0.210        ok
-         37   UNMA  Unum Group 6.250% Junior Subordinated Notes due 2058       Financials        0.830    0.202 -0.025 -0.081     -0.069     -0.198        ok
+  model_rank ticker                                                       name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
+         19    BKU                               BankUnited Inc. Common Stock             Financials        0.904    0.232  0.014 -0.099     -0.090     -0.244        ok
+         21   POST                            Post Holdings Inc. Common Stock       Consumer Staples        0.896    0.261 -0.006 -0.102     -0.073     -0.354        ok
+         24    SFD                         Smithfield Foods Inc. Common Stock       Consumer Staples        0.894    0.272  0.030 -0.006      0.009     -0.336        ok
+         25     AX                           Axos Financial Inc. Common Stock             Financials        0.891    0.255  0.025 -0.072     -0.069     -0.231        ok
+         26    EBC                       Eastern Bankshares Inc. Common Stock             Financials        0.890    0.220  0.004 -0.146     -0.121     -0.202        ok
+         30   OSIS                         OSI Systems Inc. Common Stock (DE)             Technology        0.878    0.348 -0.041 -0.018     -0.061     -0.402        ok
+         31    NAN Nuveen New York Quality Municipal Income Fund Common Stock             Financials        0.874    0.186  0.001 -0.058     -0.058     -0.205        ok
+         32    PRI                                Primerica Inc. Common Stock             Financials        0.869    0.228  0.019 -0.106     -0.067     -0.191        ok
+         34   PIPR                       Piper Sandler Companies Common Stock             Financials        0.867    0.388 -0.004 -0.113     -0.116     -0.402        ok
+         35   FIBK         First Interstate BancSystem Inc. Common Stock (DE)             Financials        0.864    0.234  0.009 -0.142     -0.112     -0.203        ok
+         39    CNS                            Cohen & Steers Inc Common Stock             Financials        0.857    0.333  0.003 -0.075     -0.079     -0.259        ok
+         40   VOYA                           Voya Financial Inc. Common Stock             Financials        0.852    0.306  0.027 -0.095     -0.067     -0.140        ok
+         42    NVR                                      NVR Inc. Common Stock Consumer Discretionary        0.850    0.373 -0.032 -0.172     -0.145     -0.400        ok
+         43   CRUS                             Cirrus Logic Inc. Common Stock             Technology        0.847    0.388 -0.010 -0.055     -0.028     -0.389        ok
+         44   SEIC                       SEI Investments Company Common Stock             Financials        0.847    0.259  0.026 -0.015     -0.031     -0.093        ok
 
 high-vol names the model likes (excluded by the volatility rule):
   model_rank ticker                                               name                 sector  score_blend  ann_vol     r5    r21  dist_ma50  hi52_prox news_flag
-          1     WT                       WisdomTree Inc. Common Stock             Financials        0.984    0.431 -0.036 -0.089     -0.111     -0.283        ok
-          2   VCTR Victory Capital Holdings Inc. Class A Common Stock             Financials        0.972    0.417 -0.051 -0.060     -0.069     -0.157        ok
-          3    FIG                    Figma Inc. Class A Common Stock             Technology        0.952    0.633 -0.059 -0.168     -0.242     -0.637        ok
-          5   COCO            The Vita Coco Company Inc. Common Stock       Consumer Staples        0.929    0.598 -0.055 -0.053     -0.067     -0.332        ok
-         13   FRSH               Freshworks Inc. Class A Common Stock             Technology        0.891    0.438 -0.058 -0.196     -0.200     -0.338        ok
-         17    ELF                    e.l.f. Beauty Inc. Common Stock Consumer Discretionary        0.885    0.471 -0.127 -0.100     -0.140     -0.223        ok
-         25   FIVE                       Five Below Inc. Common Stock Consumer Discretionary        0.857    0.431 -0.084 -0.219     -0.195     -0.329        ok
-         27   HUBS                          HubSpot Inc. Common Stock             Technology        0.856    0.563 -0.035 -0.236     -0.238     -0.613        ok
-         30   AAOI          Applied Optoelectronics Inc. Common Stock             Technology        0.842    1.218 -0.132 -0.158     -0.352     -0.855        ok
-         31   LRCX              Lam Research Corporation Common Stock             Technology        0.837    0.833 -0.092 -0.074     -0.147     -0.581        ok
+          1   FRSH               Freshworks Inc. Class A Common Stock             Technology        0.976    0.440 -0.040 -0.181     -0.186     -0.325        ok
+          4     WT                       WisdomTree Inc. Common Stock             Financials        0.951    0.432 -0.027 -0.081     -0.104     -0.277        ok
+          5    FIG                    Figma Inc. Class A Common Stock             Technology        0.947    0.633 -0.058 -0.166     -0.240     -0.636        ok
+          9   COCO            The Vita Coco Company Inc. Common Stock       Consumer Staples        0.934    0.598 -0.049 -0.047     -0.062     -0.328        ok
+         10   VCTR Victory Capital Holdings Inc. Class A Common Stock             Financials        0.931    0.417 -0.045 -0.054     -0.063     -0.151        ok
+         16   SHOO                    Steven Madden Ltd. Common Stock Consumer Discretionary        0.914    0.552 -0.047 -0.248     -0.220     -0.378        ok
+         17   BLDR             Builders FirstSource Inc. Common Stock Consumer Discretionary        0.909    0.592 -0.016 -0.196     -0.175     -0.636        ok
+         18   FIVE                       Five Below Inc. Common Stock Consumer Discretionary        0.907    0.434 -0.109 -0.240     -0.217     -0.348        ok
+         20   DNTH            Dianthus Therapeutics Inc. Common Stock            Health Care        0.902    0.664 -0.040 -0.002      0.129     -0.130        ok
+         22     WK                  Workiva Inc. Class A Common Stock             Technology        0.896    0.502 -0.037 -0.102     -0.136     -0.324        ok
